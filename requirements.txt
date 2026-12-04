@@ -1,0 +1,30 @@
+# Core Data Science
+pandas
+numpy
+matplotlib
+scikit-learn
+
+# Statistical & Forecasting
+statsmodels
+prophet
+pmdarima
+
+# Deep Learning
+torch
+
+# Visualization
+plotly
+streamlit
+streamlit-echarts
+
+# LLM Integration
+ollama
+pydantic
+
+# Utilities
+tabulate
+watchdog
+
+# Additional ML
+xgboost
+lightgbm
